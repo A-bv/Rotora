@@ -1,7 +1,11 @@
 name: UI tests
 
-# Started by hand (Actions > UI tests > Run workflow).
 on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**', LICENSE]
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**', LICENSE]
   workflow_dispatch:
 
 permissions:

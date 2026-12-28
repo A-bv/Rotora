@@ -105,7 +105,7 @@ An object receives what it needs, instead of creating it.
 - **Unit tests (Swift Testing):** loading, errors, regions, languages, and the price and flight time of a trip.
 - **UI tests (XCTest):** the main actions, e.g. changing region or opening a trip.
 - **Accessibility tests (XCTest):** Apple's audit on every tab and a trip's page, in light and dark mode.
-- **CI:** GitHub Actions runs the unit tests when the code changes. The UI tests are started by hand.
+- **CI:** GitHub Actions runs the unit tests and the UI tests when the code changes.
 
 ## What's real and what isn't
 
