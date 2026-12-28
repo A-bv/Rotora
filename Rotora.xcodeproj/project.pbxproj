@@ -1,0 +1,753 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02E7A0072EB6000000C0FFEE /* ParallaxKit in Frameworks */ = {isa = PBXBuildFile; productRef = 02E7A0082EB6000000C0FFEE /* ParallaxKit */; };
+		02B1A0012EC0000000C0FFEE /* ParallaxKit in Frameworks */ = {isa = PBXBuildFile; productRef = 02B1A0022EC0000000C0FFEE /* ParallaxKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		024A3DB62C69E263000BD135 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 024A3D9D2C69E262000BD135 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 02B1A00A2EC0000000C0FFEE;
+			remoteInfo = RotoraUITestHost;
+		};
+		024A3DC02C69E263000BD135 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 024A3D9D2C69E262000BD135 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 02B1A00A2EC0000000C0FFEE;
+			remoteInfo = RotoraUITestHost;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		024A3DA52C69E262000BD135 /* Rotora.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rotora.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		024A3DB52C69E263000BD135 /* RotoraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RotoraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		024A3DBF2C69E263000BD135 /* RotoraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RotoraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		02B1A0042EC0000000C0FFEE /* RotoraUITestHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RotoraUITestHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		02F1A0032EB7000000C0FFEE /* Exceptions for "Rotora" folder in "Rotora" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.claude/launch.json,
+			);
+			target = 024A3DA42C69E262000BD135 /* Rotora */;
+		};
+		02B1A0052EC0000000C0FFEE /* Exceptions for "Rotora" folder in "RotoraUITestHost" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.claude/launch.json,
+				App/RotoraApp.swift,
+			);
+			target = 02B1A00A2EC0000000C0FFEE /* RotoraUITestHost */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		024A3DA72C69E262000BD135 /* Rotora */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				02F1A0032EB7000000C0FFEE /* Exceptions for "Rotora" folder in "Rotora" target */,
+				02B1A0052EC0000000C0FFEE /* Exceptions for "Rotora" folder in "RotoraUITestHost" target */,
+			);
+			path = Rotora;
+			sourceTree = "<group>";
+		};
+		024A3DB82C69E263000BD135 /* RotoraTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RotoraTests;
+			sourceTree = "<group>";
+		};
+		024A3DC22C69E263000BD135 /* RotoraUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RotoraUITests;
+			sourceTree = "<group>";
+		};
+		02B1A0062EC0000000C0FFEE /* RotoraUITestHost */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RotoraUITestHost;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		024A3DA22C69E262000BD135 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02E7A0072EB6000000C0FFEE /* ParallaxKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		024A3DB22C69E263000BD135 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		024A3DBC2C69E263000BD135 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		02B1A0072EC0000000C0FFEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02B1A0012EC0000000C0FFEE /* ParallaxKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		024A3D9C2C69E262000BD135 = {
+			isa = PBXGroup;
+			children = (
+				024A3DA72C69E262000BD135 /* Rotora */,
+				024A3DB82C69E263000BD135 /* RotoraTests */,
+				024A3DC22C69E263000BD135 /* RotoraUITests */,
+				02B1A0062EC0000000C0FFEE /* RotoraUITestHost */,
+				024A3DA62C69E262000BD135 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		024A3DA62C69E262000BD135 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				024A3DA52C69E262000BD135 /* Rotora.app */,
+				024A3DB52C69E263000BD135 /* RotoraTests.xctest */,
+				024A3DBF2C69E263000BD135 /* RotoraUITests.xctest */,
+				02B1A0042EC0000000C0FFEE /* RotoraUITestHost.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		024A3DA42C69E262000BD135 /* Rotora */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 024A3DC92C69E263000BD135 /* Build configuration list for PBXNativeTarget "Rotora" */;
+			buildPhases = (
+				024A3DA12C69E262000BD135 /* Sources */,
+				024A3DA22C69E262000BD135 /* Frameworks */,
+				024A3DA32C69E262000BD135 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				024A3DA72C69E262000BD135 /* Rotora */,
+			);
+			name = Rotora;
+			packageProductDependencies = (
+				02E7A0082EB6000000C0FFEE /* ParallaxKit */,
+			);
+			productName = Rotora;
+			productReference = 024A3DA52C69E262000BD135 /* Rotora.app */;
+			productType = "com.apple.product-type.application";
+		};
+		024A3DB42C69E263000BD135 /* RotoraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 024A3DCC2C69E263000BD135 /* Build configuration list for PBXNativeTarget "RotoraTests" */;
+			buildPhases = (
+				024A3DB12C69E263000BD135 /* Sources */,
+				024A3DB22C69E263000BD135 /* Frameworks */,
+				024A3DB32C69E263000BD135 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				024A3DB72C69E263000BD135 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				024A3DB82C69E263000BD135 /* RotoraTests */,
+			);
+			name = RotoraTests;
+			productName = RotoraTests;
+			productReference = 024A3DB52C69E263000BD135 /* RotoraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		024A3DBE2C69E263000BD135 /* RotoraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 024A3DCF2C69E263000BD135 /* Build configuration list for PBXNativeTarget "RotoraUITests" */;
+			buildPhases = (
+				024A3DBB2C69E263000BD135 /* Sources */,
+				024A3DBC2C69E263000BD135 /* Frameworks */,
+				024A3DBD2C69E263000BD135 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				024A3DC12C69E263000BD135 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				024A3DC22C69E263000BD135 /* RotoraUITests */,
+			);
+			name = RotoraUITests;
+			productName = RotoraUITests;
+			productReference = 024A3DBF2C69E263000BD135 /* RotoraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		02B1A00A2EC0000000C0FFEE /* RotoraUITestHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 02B1A00B2EC0000000C0FFEE /* Build configuration list for PBXNativeTarget "RotoraUITestHost" */;
+			buildPhases = (
+				02B1A0092EC0000000C0FFEE /* Sources */,
+				02B1A0072EC0000000C0FFEE /* Frameworks */,
+				02B1A0082EC0000000C0FFEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				024A3DA72C69E262000BD135 /* Rotora */,
+				02B1A0062EC0000000C0FFEE /* RotoraUITestHost */,
+			);
+			name = RotoraUITestHost;
+			packageProductDependencies = (
+				02B1A0022EC0000000C0FFEE /* ParallaxKit */,
+			);
+			productName = RotoraUITestHost;
+			productReference = 02B1A0042EC0000000C0FFEE /* RotoraUITestHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		024A3D9D2C69E262000BD135 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					024A3DA42C69E262000BD135 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					024A3DB42C69E263000BD135 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 02B1A00A2EC0000000C0FFEE;
+					};
+					024A3DBE2C69E263000BD135 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 02B1A00A2EC0000000C0FFEE;
+					};
+					02B1A00A2EC0000000C0FFEE = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = 024A3DA02C69E262000BD135 /* Build configuration list for PBXProject "Rotora" */;
+			developmentRegion = en;
+			knownRegions = (
+				en,
+				Base,
+				fr,
+			);
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			mainGroup = 024A3D9C2C69E262000BD135;
+			packageReferences = (
+				02E7A0092EB6000000C0FFEE /* XCRemoteSwiftPackageReference "ParallaxKit" */,
+			);
+			productRefGroup = 024A3DA62C69E262000BD135 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				024A3DA42C69E262000BD135 /* Rotora */,
+				024A3DB42C69E263000BD135 /* RotoraTests */,
+				024A3DBE2C69E263000BD135 /* RotoraUITests */,
+				02B1A00A2EC0000000C0FFEE /* RotoraUITestHost */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		024A3DA32C69E262000BD135 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		024A3DB32C69E263000BD135 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		024A3DBD2C69E263000BD135 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		02B1A0082EC0000000C0FFEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		024A3DA12C69E262000BD135 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		024A3DB12C69E263000BD135 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		024A3DBB2C69E263000BD135 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		02B1A0092EC0000000C0FFEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		024A3DB72C69E263000BD135 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 02B1A00A2EC0000000C0FFEE /* RotoraUITestHost */;
+			targetProxy = 024A3DB62C69E263000BD135 /* PBXContainerItemProxy */;
+		};
+		024A3DC12C69E263000BD135 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 02B1A00A2EC0000000C0FFEE /* RotoraUITestHost */;
+			targetProxy = 024A3DC02C69E263000BD135 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+
+/* Begin XCBuildConfiguration section */
+		024A3DC72C69E263000BD135 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ANNM3BXP39;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		024A3DC82C69E263000BD135 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ANNM3BXP39;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		024A3DCA2C69E263000BD135 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Rotora/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.Rotora;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		024A3DCB2C69E263000BD135 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Rotora/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.Rotora;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		024A3DCD2C69E263000BD135 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.RotoraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RotoraUITestHost.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RotoraUITestHost";
+			};
+			name = Debug;
+		};
+		024A3DCE2C69E263000BD135 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.RotoraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RotoraUITestHost.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RotoraUITestHost";
+			};
+			name = Release;
+		};
+		024A3DD02C69E263000BD135 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.RotoraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RotoraUITestHost;
+			};
+			name = Debug;
+		};
+		024A3DD12C69E263000BD135 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.RotoraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RotoraUITestHost;
+			};
+			name = Release;
+		};
+		02B1A00C2EC0000000C0FFEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.RotoraUITestHost;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		02B1A00D2EC0000000C0FFEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = t.RotoraUITestHost;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		024A3DA02C69E262000BD135 /* Build configuration list for PBXProject "Rotora" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				024A3DC72C69E263000BD135 /* Debug */,
+				024A3DC82C69E263000BD135 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		024A3DC92C69E263000BD135 /* Build configuration list for PBXNativeTarget "Rotora" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				024A3DCA2C69E263000BD135 /* Debug */,
+				024A3DCB2C69E263000BD135 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		024A3DCC2C69E263000BD135 /* Build configuration list for PBXNativeTarget "RotoraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				024A3DCD2C69E263000BD135 /* Debug */,
+				024A3DCE2C69E263000BD135 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		024A3DCF2C69E263000BD135 /* Build configuration list for PBXNativeTarget "RotoraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				024A3DD02C69E263000BD135 /* Debug */,
+				024A3DD12C69E263000BD135 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		02B1A00B2EC0000000C0FFEE /* Build configuration list for PBXNativeTarget "RotoraUITestHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02B1A00C2EC0000000C0FFEE /* Debug */,
+				02B1A00D2EC0000000C0FFEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		02E7A0092EB6000000C0FFEE /* XCRemoteSwiftPackageReference "ParallaxKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/A-bv/ParallaxKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		02E7A0082EB6000000C0FFEE /* ParallaxKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02E7A0092EB6000000C0FFEE /* XCRemoteSwiftPackageReference "ParallaxKit" */;
+			productName = ParallaxKit;
+		};
+		02B1A0022EC0000000C0FFEE /* ParallaxKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02E7A0092EB6000000C0FFEE /* XCRemoteSwiftPackageReference "ParallaxKit" */;
+			productName = ParallaxKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 024A3D9D2C69E262000BD135 /* Project object */;
+}

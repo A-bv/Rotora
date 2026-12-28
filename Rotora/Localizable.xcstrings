@@ -1,0 +1,996 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ in the air" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ de vol"
+          }
+        }
+      }
+    },
+    "Above it all." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prenez de la hauteur."
+          }
+        }
+      }
+    },
+    "Abu Dhabi" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abou Dabi"
+          }
+        }
+      }
+    },
+    "Alps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alpes"
+          }
+        }
+      }
+    },
+    "April to October." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "D'avril à octobre."
+          }
+        }
+      }
+    },
+    "Around the Matterhorn" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autour du Cervin"
+          }
+        }
+      }
+    },
+    "Availability" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disponibilité"
+          }
+        }
+      }
+    },
+    "Book" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réserver"
+          }
+        }
+      }
+    },
+    "Booking" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réservation"
+          }
+        }
+      }
+    },
+    "By road, the same trip can take an hour." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par la route, le même trajet peut prendre une heure."
+          }
+        }
+      }
+    },
+    "Canada" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canada"
+          }
+        }
+      }
+    },
+    "Capri" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capri"
+          }
+        }
+      }
+    },
+    "Car to your hotel." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voiture jusqu'à votre hôtel."
+          }
+        }
+      }
+    },
+    "Chamonix" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chamonix"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer"
+          }
+        }
+      }
+    },
+    "Coast print" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affiche de la côte"
+          }
+        }
+      }
+    },
+    "Coffee stop in Bellagio." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause café à Bellagio."
+          }
+        }
+      }
+    },
+    "Content loaded" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contenu chargé"
+          }
+        }
+      }
+    },
+    "Drinks in the lounge." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boissons au salon."
+          }
+        }
+      }
+    },
+    "Dubai" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dubaï"
+          }
+        }
+      }
+    },
+    "Europe" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europe"
+          }
+        }
+      }
+    },
+    "Every evening, weather permitting." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tous les soirs, si la météo le permet."
+          }
+        }
+      }
+    },
+    "Every seat has a view" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une vue à chaque place"
+          }
+        }
+      }
+    },
+    "Flight voucher" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bon pour un vol"
+          }
+        }
+      }
+    },
+    "Flights" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vols"
+          }
+        }
+      }
+    },
+    "Flights every half hour on weekdays." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un vol toutes les demi-heures en semaine."
+          }
+        }
+      }
+    },
+    "French Riviera" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Côte d'Azur"
+          }
+        }
+      }
+    },
+    "Fridays to Mondays, May to September." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du vendredi au lundi, de mai à septembre."
+          }
+        }
+      }
+    },
+    "From %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À partir de %@"
+          }
+        }
+      }
+    },
+    "From Como to Bellagio, over the villas and their gardens." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De Côme à Bellagio, au-dessus des villas et de leurs jardins."
+          }
+        }
+      }
+    },
+    "Geneva" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genève"
+          }
+        }
+      }
+    },
+    "Gifts" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cadeaux"
+          }
+        }
+      }
+    },
+    "Good to know" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bon à savoir"
+          }
+        }
+      }
+    },
+    "Grand Canyon" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grand Canyon"
+          }
+        }
+      }
+    },
+    "Greece" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grèce"
+          }
+        }
+      }
+    },
+    "Helicopter flights to the city, the coast and the mountains." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Des vols en hélicoptère vers la ville, la côte et la montagne."
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accueil"
+          }
+        }
+      }
+    },
+    "If we can't fly, we move your trip or refund it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si le vol est impossible, nous le déplaçons ou le remboursons."
+          }
+        }
+      }
+    },
+    "Included" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inclus"
+          }
+        }
+      }
+    },
+    "Italy" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Italie"
+          }
+        }
+      }
+    },
+    "JFK" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JFK"
+          }
+        }
+      }
+    },
+    "Lake Como" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lac de Côme"
+          }
+        }
+      }
+    },
+    "Large windows on both sides, and a headset for everyone." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De grandes vitres des deux côtés, et un casque pour chacun."
+          }
+        }
+      }
+    },
+    "Las Vegas" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las Vegas"
+          }
+        }
+      }
+    },
+    "Loading" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chargement"
+          }
+        }
+      }
+    },
+    "Manhattan" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manhattan"
+          }
+        }
+      }
+    },
+    "Minutes, not hours" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Des minutes, pas des heures"
+          }
+        }
+      }
+    },
+    "Monaco" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monaco"
+          }
+        }
+      }
+    },
+    "Montauk" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Montauk"
+          }
+        }
+      }
+    },
+    "Mornings, when the air is calm." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le matin, quand l'air est calme."
+          }
+        }
+      }
+    },
+    "My trips" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mes voyages"
+          }
+        }
+      }
+    },
+    "Naples" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naples"
+          }
+        }
+      }
+    },
+    "Navy cotton, one size." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coton bleu marine, taille unique."
+          }
+        }
+      }
+    },
+    "Nevada, USA" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nevada, États-Unis"
+          }
+        }
+      }
+    },
+    "New York, USA" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New York, États-Unis"
+          }
+        }
+      }
+    },
+    "News" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualités"
+          }
+        }
+      }
+    },
+    "Nice" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nice"
+          }
+        }
+      }
+    },
+    "Nice to Monaco takes 7 minutes in the air." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De Nice à Monaco, il faut 7 minutes de vol."
+          }
+        }
+      }
+    },
+    "No trips yet" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun voyage pour l'instant"
+          }
+        }
+      }
+    },
+    "On request" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur demande"
+          }
+        }
+      }
+    },
+    "One loop around the crater, with the white villages on the cliff." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une boucle autour du cratère, avec les villages blancs sur la falaise."
+          }
+        }
+      }
+    },
+    "One soft bag of up to 10 kg per person." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un sac souple de 10 kg maximum par personne."
+          }
+        }
+      }
+    },
+    "Pack light" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voyagez léger"
+          }
+        }
+      }
+    },
+    "Passengers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passagers"
+          }
+        }
+      }
+    },
+    "Per seat" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par personne"
+          }
+        }
+      }
+    },
+    "Picnic by the river." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pique-nique au bord de la rivière."
+          }
+        }
+      }
+    },
+    "Pilot's cap" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Casquette de pilote"
+          }
+        }
+      }
+    },
+    "Price" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prix"
+          }
+        }
+      }
+    },
+    "Private aircraft" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appareil privatisé"
+          }
+        }
+      }
+    },
+    "Provence, France" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provence, France"
+          }
+        }
+      }
+    },
+    "Region" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Région"
+          }
+        }
+      }
+    },
+    "Retry" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réessayer"
+          }
+        }
+      }
+    },
+    "Room for skis." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De la place pour les skis."
+          }
+        }
+      }
+    },
+    "Rotora is an invented brand: nothing here is for sale." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotora est une marque inventée : rien n'est à vendre ici."
+          }
+        }
+      }
+    },
+    "Santorini at sunset" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Santorin au coucher du soleil"
+          }
+        }
+      }
+    },
+    "See trips" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voir les trajets"
+          }
+        }
+      }
+    },
+    "Tell us where and when. We find the aircraft and the pilot." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dites-nous où et quand. Nous trouvons l'appareil et le pilote."
+          }
+        }
+      }
+    },
+    "The Riviera from the air, 50 × 70 cm." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La Riviera vue du ciel, 50 × 70 cm."
+          }
+        }
+      }
+    },
+    "The route follows the coast from one city to the other." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'itinéraire suit la côte d'une ville à l'autre."
+          }
+        }
+      }
+    },
+    "The weather decides" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La météo décide"
+          }
+        }
+      }
+    },
+    "The whole of Long Island passes under the window." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout Long Island défile sous le hublot."
+          }
+        }
+      }
+    },
+    "Tours by the seat" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tours partagés"
+          }
+        }
+      }
+    },
+    "Tours just for you" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tours privés"
+          }
+        }
+      }
+    },
+    "Turquoise water, 700 metres of cliffs and lavender fields in July." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eau turquoise, 700 mètres de falaises et champs de lavande en juillet."
+          }
+        }
+      }
+    },
+    "USA" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "États-Unis"
+          }
+        }
+      }
+    },
+    "Unable to load content. Check your connection and try again." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de charger le contenu. Vérifiez votre connexion et réessayez."
+          }
+        }
+      }
+    },
+    "United Arab Emirates" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Émirats arabes unis"
+          }
+        }
+      }
+    },
+    "United States" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "États-Unis"
+          }
+        }
+      }
+    },
+    "Valid for one year on any flight." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valable un an sur tous les vols."
+          }
+        }
+      }
+    },
+    "Verdon Gorge" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gorges du Verdon"
+          }
+        }
+      }
+    },
+    "Where to?" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On va où ?"
+          }
+        }
+      }
+    },
+    "World" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monde"
+          }
+        }
+      }
+    },
+    "Worldwide" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monde entier"
+          }
+        }
+      }
+    },
+    "You land at the bottom of the canyon." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous vous posez au fond du canyon."
+          }
+        }
+      }
+    },
+    "You see all four faces of the mountain, then the glaciers behind it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous voyez les quatre faces de la montagne, puis les glaciers derrière elle."
+          }
+        }
+      }
+    },
+    "You see the Faraglioni rocks just before landing." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les rochers des Faraglioni apparaissent juste avant l'atterrissage."
+          }
+        }
+      }
+    },
+    "Your own route" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre propre trajet"
+          }
+        }
+      }
+    },
+    "Your upcoming and past flights will appear here." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos vols à venir et passés apparaîtront ici."
+          }
+        }
+      }
+    },
+    "Zermatt, Switzerland" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zermatt, Suisse"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,24 @@
+{
+  "services": [
+    {
+      "title": "Navette de la Riviera",
+      "description": "De Nice à Monaco en 7 minutes, à la place.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/monaco.jpg"
+    },
+    {
+      "title": "Capri depuis Naples",
+      "description": "Au-dessus de la baie en 20 minutes, d'avril à octobre.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/capri.jpg"
+    },
+    {
+      "title": "Matins de ski",
+      "description": "De Genève à Chamonix, skis compris.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/chamonix.jpg"
+    },
+    {
+      "title": "Santorin au coucher du soleil",
+      "description": "Une boucle de 20 minutes autour du cratère.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/santorini.jpg"
+    }
+  ]
+}

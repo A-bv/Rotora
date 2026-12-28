@@ -1,0 +1,24 @@
+{
+  "services": [
+    {
+      "title": "Riviera shuttle",
+      "description": "Nice to Monaco in 7 minutes, by the seat.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/monaco.jpg"
+    },
+    {
+      "title": "Capri from Naples",
+      "description": "Over the bay in 20 minutes, from April to October.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/capri.jpg"
+    },
+    {
+      "title": "Ski mornings",
+      "description": "Geneva to Chamonix, skis included.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/chamonix.jpg"
+    },
+    {
+      "title": "Santorini at sunset",
+      "description": "A 20-minute loop around the crater.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/santorini.jpg"
+    }
+  ]
+}

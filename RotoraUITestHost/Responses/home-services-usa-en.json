@@ -1,0 +1,19 @@
+{
+  "services": [
+    {
+      "title": "Airport hops",
+      "description": "Manhattan to JFK in 8 minutes, every half hour on weekdays.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/manhattan.jpg"
+    },
+    {
+      "title": "Weekends in Montauk",
+      "description": "Leave the office on Friday, watch the sunset from the beach.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/montauk.jpg"
+    },
+    {
+      "title": "Grand Canyon picnic",
+      "description": "Fly from Las Vegas and have lunch by the river.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/grandCanyon.jpg"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "articles": [
+    {
+      "title": "Plus doux pour les oreilles",
+      "description": "Nos nouveaux itinéraires passent au-dessus de l'eau, loin des maisons.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/openSea.jpg"
+    },
+    {
+      "title": "Le lac de Côme ouvre au printemps",
+      "description": "Les tours privés commencent le 1er avril, avec une pause café à Bellagio.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/como.jpg"
+    },
+    {
+      "title": "Rencontrez les pilotes",
+      "description": "Quatre d'entre eux racontent leur atterrissage préféré.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/bookHeader.jpg"
+    },
+    {
+      "title": "Emportez vos skis",
+      "description": "Tous les vols d'hiver vers Chamonix ont maintenant un porte-skis.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/chamonix.jpg"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "articles": [
+    {
+      "title": "Lighter on the ears",
+      "description": "Our new flight paths stay over water, away from homes.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/openSea.jpg"
+    },
+    {
+      "title": "Lake Como opens in spring",
+      "description": "Private tours start on April 1, with a coffee stop in Bellagio.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/como.jpg"
+    },
+    {
+      "title": "Meet the pilots",
+      "description": "Four of them tell us about their favourite landing.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/bookHeader.jpg"
+    },
+    {
+      "title": "Bring your skis",
+      "description": "Every winter flight to Chamonix now has a ski rack.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/chamonix.jpg"
+    }
+  ]
+}

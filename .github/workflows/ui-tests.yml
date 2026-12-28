@@ -1,0 +1,60 @@
+name: UI tests
+
+# Started by hand (Actions > UI tests > Run workflow).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push to the same branch replaces the run still going.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ui-tests:
+    name: UI tests
+    # Apple silicon, because the UI tests are too slow to be reliable on
+    # GitHub's Intel Macs. When no such Mac is free, retry-ui-tests.yml starts
+    # this again.
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - name: Start the simulator
+        run: |
+          # The last one listed has the newest iOS.
+          id=$(xcrun simctl list devices available | grep 'iPhone 17 Pro (' | tail -1 | grep -oE '[0-9A-F-]{36}')
+          echo "DEVICE_ID=$id" >> "$GITHUB_ENV"
+          xcrun simctl bootstatus "$id" -b
+          # Skip the keyboard's slide-to-type introduction, which blocks typing.
+          xcrun simctl spawn "$id" defaults write com.apple.Preferences DidShowContinuousPathIntroduction -bool true
+      - name: Run the UI tests
+        run: |
+          xcodebuild test \
+            -project Rotora.xcodeproj \
+            -scheme Rotora \
+            -destination "id=$DEVICE_ID" \
+            -only-testing:RotoraUITests \
+            -parallel-testing-enabled NO \
+            -retry-tests-on-failure -test-iterations 3 \
+            -resultBundlePath TestResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO
+      # A retry keeps a slow simulator from failing the run, so a test that
+      # failed, or needed more than one try, is flagged on the run's summary.
+      - name: Flag failed and retried tests
+        if: always()
+        run: |
+          xcrun xcresulttool get test-results tests --path TestResults.xcresult | jq -r '
+            .. | objects | select(.nodeType? == "Test Case")
+            | ([.children[]? | select(.nodeType == "Repetition")] | length) as $runs
+            | select(.result == "Failed" or $runs > 1)
+            | ([.. | objects | select(.nodeType? == "Failure Message") | .name][0] // "" | split("\n")[0]) as $why
+            | "::\(if .result == "Failed" then "error" else "warning" end) title=\(.name)::\(.result) after \([$runs, 1] | max) run(s). \($why)"'
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: UITestResults
+          path: TestResults.xcresult
+          retention-days: 14

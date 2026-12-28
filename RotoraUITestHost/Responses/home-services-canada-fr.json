@@ -1,0 +1,19 @@
+{
+  "services": [
+    {
+      "title": "Vancouver vu du ciel",
+      "description": "Le port, les ponts et la forêt en une demi-heure.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/vancouver.jpg"
+    },
+    {
+      "title": "Direction Whistler",
+      "description": "Échangez deux heures de route contre 35 minutes de montagnes.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/whistler.jpg"
+    },
+    {
+      "title": "Chutes du Niagara",
+      "description": "Un tour de 15 minutes au-dessus des chutes.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/niagara.jpg"
+    }
+  ]
+}

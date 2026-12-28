@@ -1,0 +1,19 @@
+{
+  "services": [
+    {
+      "title": "Vols vers l'aéroport",
+      "description": "De Manhattan à JFK en 8 minutes, toutes les demi-heures en semaine.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/manhattan.jpg"
+    },
+    {
+      "title": "Week-ends à Montauk",
+      "description": "Quittez le bureau le vendredi, admirez le coucher du soleil depuis la plage.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/montauk.jpg"
+    },
+    {
+      "title": "Pique-nique au Grand Canyon",
+      "description": "Décollez de Las Vegas et déjeunez au bord de la rivière.",
+      "image_url": "https://gist.githubusercontent.com/A-bv/335d6a5b96df72d0251cf4a5f54efe3a/raw/grandCanyon.jpg"
+    }
+  ]
+}
