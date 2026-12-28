@@ -32,6 +32,7 @@ struct GiftsView: View {
                 } footer: {
                     Text(Strings.note)
                         .foregroundStyle(.secondaryTextRotora)
+                        .keyboardReachableInList()
                 }
             }
             .scrollContentBackground(.hidden)
@@ -69,8 +70,7 @@ struct GiftsView: View {
                 .foregroundStyle(.tint)
         }
         .padding(.vertical, Constants.rowPadding)
-        .accessibilityElement(children: .combine)
-        .focusable()
+        .keyboardReachableInList()
     }
 }
 
