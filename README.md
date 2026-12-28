@@ -115,9 +115,9 @@ An object receives what it needs, instead of creating it.
 
 ## Accessibility
 
-**Grade: 1/3.** Some checks done, no full WCAG 2.1 AA review.
+**Grade: 2/3.** Every WCAG 2.1 AA criterion reviewed on December 28, 2026, with no known problem left.
 
-**To reach 2/3:** check every criterion on screen, starting with the title on the Home photo, very large text and keyboard use.
+**To reach 3/3:** listen to the app with VoiceOver.
 
 ## Build & run
 
