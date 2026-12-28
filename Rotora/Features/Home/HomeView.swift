@@ -25,8 +25,11 @@ struct HomeView: View {
         ]
     }
 
+    @Environment(\.verticalSizeClass) private var verticalSizeClass
     @State private var viewModel: ServicesViewModel
     @State private var selectedCard: TripCard?
+    @State private var listReachesTabBar = false
+    @State private var footerReachesTabBar = false
 
     init(service: RotoraService) {
         _viewModel = State(initialValue: ServicesViewModel(service: service))
@@ -34,6 +37,7 @@ struct HomeView: View {
 
     var body: some View {
         GeometryReader { geometry in
+            let tabBarTop = geometry.frame(in: .global).maxY
             StretchyHeaderScrollView(
                 headerHeight: headerHeight(in: geometry),
                 overlap: Constants.overlap,
@@ -51,20 +55,31 @@ struct HomeView: View {
                 HomeHeader(scrollOffset: scrollOffset, insets: headerInsets(in: geometry)) { selectedCard = $0 }
             } content: {
                 ServicesListView(viewModel: viewModel)
+                    .onGeometryChange(for: Bool.self) { list in
+                        list.frame(in: .global).minY < tabBarTop
+                    } action: { listReachesTabBar = $0 }
             } footer: {
                 WhyFlyRotoraView()
                     .padding(.bottom, Constants.footerSpacing)
                     .padding(.horizontal, Constants.footerPadding)
+                    .onGeometryChange(for: Bool.self) { footer in
+                        footer.frame(in: .global).minY < tabBarTop
+                    } action: { footerReachesTabBar = $0 }
             }
         }
         .task(id: viewModel.selectedRegion) {
             await viewModel.fetchServices()
         }
-        .scrollEdgeEffectHidden(true, for: .bottom)
-        .background(.nightRotora)
+        .scrollEdgeEffectStyle(.hard, for: .bottom)
+        .background(tabBarBackground)
         .sheet(item: $selectedCard) { card in
             TripDetailView(card: card)
         }
+    }
+
+    private var tabBarBackground: Color {
+        let isUpright = verticalSizeClass == .regular
+        return isUpright && listReachesTabBar && !footerReachesTabBar ? .primaryRotora : .nightRotora
     }
 
     private func headerHeight(in geometry: GeometryProxy) -> CGFloat {

@@ -36,6 +36,7 @@ struct BookingsView: View {
             }
             .padding(.vertical, Constants.titleSpacing)
         }
+        .scrollEdgeEffectStyle(.hard, for: .bottom)
         .background(.primaryRotora)
         .sheet(item: $selectedCard) { card in
             TripDetailView(card: card)
