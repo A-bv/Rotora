@@ -81,6 +81,13 @@ MVVM stands for **Model** (the data), **View** (what the user sees) and **ViewMo
 
 ## Technical choices
 
+### Two languages
+
+The app's own text and what it loads from the internet are in the same language.
+
+- **How:** the app's own text is translated inside the app, e.g. the trips. For the services and the news, the app asks the server for the version in that language.
+- **Why:** a screen never mixes the two languages.
+
 ### Concurrency
 
 - **`async/await`:** the app stays responsive during a long task, e.g. loading the news.
