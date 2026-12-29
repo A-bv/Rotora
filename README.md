@@ -51,6 +51,7 @@ MVVM stands for **Model** (the data), **View** (what the user sees) and **ViewMo
 | Part | Name | Used for | From |
 | --- | --- | --- | --- |
 | Design system | [ParallaxKit](https://github.com/A-bv/ParallaxKit) | pictures that move with the scroll | Custom |
+| App | [UIKit](https://developer.apple.com/documentation/uikit) | the title font | Apple |
 | Web API | [GitHub Gist](https://gist.github.com) | the services and the news | GitHub |
 
 </details>
