@@ -1,5 +1,5 @@
 //
-//  RegionPicker.swift
+//  DestinationPicker.swift
 //  Rotora
 //
 //  Created by Alexandre Bevilacqua on 15.01.2025.
@@ -7,8 +7,8 @@
 
 import SwiftUI
 
-struct RegionPicker: View {
-    @Binding var selection: TripCard.Region
+struct DestinationPicker: View {
+    @Binding var selection: TripCard.Destination
     let sidePadding: CGFloat
 
     private enum Constants {
@@ -19,20 +19,20 @@ struct RegionPicker: View {
     var body: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: Constants.spacing) {
-                ForEach(TripCard.Region.allCases, id: \.self) { region in
-                    chip(region)
+                ForEach(TripCard.Destination.allCases, id: \.self) { destination in
+                    chip(destination)
                 }
             }
             .padding(.horizontal, sidePadding)
         }
     }
 
-    private func chip(_ region: TripCard.Region) -> some View {
-        let isSelected = region == selection
+    private func chip(_ destination: TripCard.Destination) -> some View {
+        let isSelected = destination == selection
         return Button {
-            selection = region
+            selection = destination
         } label: {
-            Text(region.title)
+            Text(destination.title)
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(isSelected ? Color.primaryRotora : .primary)
                 .padding(Constants.insets)
@@ -43,7 +43,7 @@ struct RegionPicker: View {
     }
 }
 
-private extension TripCard.Region {
+private extension TripCard.Destination {
     var title: String {
         switch self {
         case .europe: String(localized: "Europe")
@@ -54,6 +54,6 @@ private extension TripCard.Region {
 }
 
 #Preview {
-    @Previewable @State var region: TripCard.Region = .europe
-    RegionPicker(selection: $region, sidePadding: 28)
+    @Previewable @State var destination: TripCard.Destination = .europe
+    DestinationPicker(selection: $destination, sidePadding: 28)
 }

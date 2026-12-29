@@ -16,7 +16,7 @@ struct TripCardTests {
             name: name,
             image: "monaco",
             location: "Nice, France",
-            region: .europe,
+            destination: .europe,
             singleSeatReservation: false,
             type: .privateTour,
             price: price,

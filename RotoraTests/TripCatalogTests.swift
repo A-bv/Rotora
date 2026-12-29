@@ -22,9 +22,9 @@ struct TripCatalogTests {
         }
     }
 
-    @Test func everyRegion_hasTrips() {
-        for region in TripCard.Region.allCases {
-            #expect(TripCatalog.all.contains { $0.region == region }, "\(region) has no trips")
+    @Test func everyDestination_hasTrips() {
+        for destination in TripCard.Destination.allCases {
+            #expect(TripCatalog.all.contains { $0.destination == destination }, "\(destination) has no trips")
         }
     }
 }

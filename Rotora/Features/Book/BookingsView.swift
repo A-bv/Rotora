@@ -21,7 +21,7 @@ struct BookingsView: View {
         static let sectionSpacing: CGFloat = 12
     }
 
-    @State private var region: TripCard.Region = .europe
+    @State private var destination: TripCard.Destination = .europe
     @State private var selectedCard: TripCard?
 
     var body: some View {
@@ -31,7 +31,7 @@ struct BookingsView: View {
                     .font(.largeTitle.bold())
                     .accessibilityAddTraits(.isHeader)
                     .padding(.horizontal, Constants.sidePadding)
-                RegionPicker(selection: $region, sidePadding: Constants.sidePadding)
+                DestinationPicker(selection: $destination, sidePadding: Constants.sidePadding)
                 sections
             }
             .padding(.vertical, Constants.titleSpacing)
@@ -49,12 +49,12 @@ struct BookingsView: View {
             section(Strings.sharedTours, type: .sharedTour)
             section(Strings.privateTours, type: .privateTour)
         }
-        .id(region)
+        .id(destination)
     }
 
     @ViewBuilder
     private func section(_ title: String, type: TripCard.ServiceType) -> some View {
-        let cards = TripCatalog.all.filter { $0.type == type && $0.region == region }
+        let cards = TripCatalog.all.filter { $0.type == type && $0.destination == destination }
         if !cards.isEmpty {
             SectionView(title: title, cards: cards) { selectedCard = $0 }
         }

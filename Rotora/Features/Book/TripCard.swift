@@ -19,7 +19,7 @@ struct TripCard: Identifiable, Hashable {
         case privateTour
     }
     
-    enum Region: CaseIterable {
+    enum Destination: CaseIterable {
         case europe
         case usa
         case worldwide
@@ -41,7 +41,7 @@ struct TripCard: Identifiable, Hashable {
     let name: Name
     let image: String
     let location: String
-    let region: Region
+    let destination: Destination
     let singleSeatReservation: Bool
     let type: ServiceType
     let price: Int?
@@ -71,7 +71,7 @@ struct TripCard: Identifiable, Hashable {
         name: Name,
         image: String,
         location: String,
-        region: Region,
+        destination: Destination,
         singleSeatReservation: Bool,
         type: ServiceType,
         price: Int? = nil,
@@ -87,7 +87,7 @@ struct TripCard: Identifiable, Hashable {
         self.name = name
         self.image = image
         self.location = location
-        self.region = region
+        self.destination = destination
         self.singleSeatReservation = singleSeatReservation
         self.type = type
         self.price = price
