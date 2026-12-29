@@ -731,7 +731,7 @@
 			repositoryURL = "https://github.com/A-bv/ParallaxKit";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
+				minimumVersion = 2.3.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

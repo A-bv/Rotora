@@ -34,7 +34,6 @@ struct SectionView: View {
                 Image(decorative: card.image)
                     .resizable()
                     .aspectRatio(contentMode: .fill)
-                    .allowsHitTesting(false)
             } overlay: { card in
                 Button {
                     onSelect(card)
