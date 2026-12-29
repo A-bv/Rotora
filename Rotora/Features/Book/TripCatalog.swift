@@ -160,7 +160,7 @@ enum TripCatalog {
             price: 260,
             currency: .euro,
             duration: 35,
-            additionalInformation: String(localized: "Turquoise water, 700 metres of cliffs and lavender fields in July."),
+            additionalInformation: String(localized: "Turquoise water, 700 meters of cliffs and lavender fields in July."),
             minPeople: 1,
             maxPeople: 1
         ),
