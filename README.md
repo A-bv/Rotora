@@ -11,10 +11,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
 <p align="center">
-  <img src="docs/screenshots/home.png" width="190" alt="Home screen with a view from the cockpit, the title Above it all, and trips to Monaco and Capri with their flight times">
-  <img src="docs/screenshots/book.png" width="190" alt="Book screen with a choice of regions and a card for the flight from Nice to Monaco, showing 7 minutes in large and its price">
-  <img src="docs/screenshots/trip.png" width="190" alt="Trip page from Nice to Monaco with a photo, a dial showing 7 minutes, the price and how it is booked">
-  <img src="docs/screenshots/gifts.png" width="190" alt="Gifts screen with a photo from a cockpit, a flight voucher, a pilot's cap and a print, each with its price">
+  <img src="docs/screenshots/home.png" width="160" alt="Home screen with a view from the cockpit, the title Above it all, and trips to Monaco and Capri with their flight times">
+  <img src="docs/screenshots/book.png" width="160" alt="Book screen with a choice of regions and a card for the flight from Nice to Monaco, showing 7 minutes in large and its price">
+  <img src="docs/screenshots/trip.png" width="160" alt="Trip page from Nice to Monaco with a photo, a dial showing 7 minutes, the price and how it is booked">
+  <img src="docs/screenshots/news.png" width="160" alt="News screen with four short articles, each with a photo: quieter flight paths, tours of Lake Como, the pilots and skiing in Chamonix">
+  <img src="docs/screenshots/gifts.png" width="160" alt="Gifts screen with a photo from a cockpit, a flight voucher, a pilot's cap and a print, each with its price">
 </p>
 
 ## About
