@@ -37,8 +37,23 @@ struct TripCard: Identifiable, Hashable {
         }
     }
     
-    var id: UUID = .init()
-    var name: Name
+    let id = UUID()
+    let name: Name
+    let image: String
+    let location: String
+    let region: Region
+    let singleSeatReservation: Bool
+    let type: ServiceType
+    let price: Int?
+    let currency: CardCurrency
+    let additionalServices: String?
+    let duration: Int?
+    let additionalInformation: String?
+    let availability: String?
+    let minPeople: Int?
+    let maxPeople: Int?
+    let isFeatured: Bool
+
     var title: String {
         switch name {
         case .route(let departure, let arrival): "\(departure) - \(arrival)"
@@ -51,30 +66,38 @@ struct TripCard: Identifiable, Hashable {
         case .tour(let title): title
         }
     }
-    var priceTag: String? {
-        price.map { price in
-            let formattedPrice = price.formatted(.currency(code: currency.code).presentation(.narrow).precision(.fractionLength(0)))
-            return String(localized: "From \(formattedPrice)")
-        }
+
+    init(
+        name: Name,
+        image: String,
+        location: String,
+        region: Region,
+        singleSeatReservation: Bool,
+        type: ServiceType,
+        price: Int? = nil,
+        currency: CardCurrency,
+        additionalServices: String? = nil,
+        duration: Int? = nil,
+        additionalInformation: String? = nil,
+        availability: String? = nil,
+        minPeople: Int? = nil,
+        maxPeople: Int? = nil,
+        isFeatured: Bool = false
+    ) {
+        self.name = name
+        self.image = image
+        self.location = location
+        self.region = region
+        self.singleSeatReservation = singleSeatReservation
+        self.type = type
+        self.price = price
+        self.currency = currency
+        self.additionalServices = additionalServices
+        self.duration = duration
+        self.additionalInformation = additionalInformation
+        self.availability = availability
+        self.minPeople = minPeople
+        self.maxPeople = maxPeople
+        self.isFeatured = isFeatured
     }
-    var durationTag: String? {
-        duration.map { Duration.seconds($0 * 60).formatted(.units(allowed: [.hours, .minutes], width: .wide)) }
-    }
-    var spokenSummary: String {
-        [title, location, priceTag, durationTag].compactMap(\.self).formatted(.list(type: .and, width: .narrow))
-    }
-    var image: String
-    var location: String
-    var region: Region
-    var singleSeatReservation: Bool
-    var type: ServiceType
-    var price: Int?
-    var currency: CardCurrency
-    var additionalServices: String?
-    var duration: Int?
-    var additionalInformation: String?
-    var availability: String?
-    var minPeople: Int?
-    var maxPeople: Int?
-    var isFeatured = false
 }
