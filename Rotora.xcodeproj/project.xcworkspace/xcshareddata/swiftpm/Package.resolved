@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/A-bv/ParallaxKit",
       "state" : {
-        "revision" : "f8a9be9a3d50b92433b752782ae9c02a5023d1c4",
-        "version" : "2.1.2"
+        "revision" : "195c2770fd53940a25bc591c5e582d232b9db0f4",
+        "version" : "2.2.0"
       }
     }
   ],

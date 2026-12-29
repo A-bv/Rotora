@@ -7,7 +7,7 @@
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![iOS 26.5+](https://img.shields.io/badge/iOS-26.5%2B-007AFF?logo=apple&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-8E44AD)
-[![ParallaxKit](https://img.shields.io/badge/ParallaxKit-2.1-8250DF)](https://github.com/A-bv/ParallaxKit)
+[![ParallaxKit](https://img.shields.io/badge/ParallaxKit-2.2-8250DF)](https://github.com/A-bv/ParallaxKit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
 <p align="center">
