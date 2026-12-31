@@ -33,6 +33,8 @@ The app borrows from the cockpit. It opens on the view from the front seats, and
 
 ## Architecture
 
+MVVM stands for **Model** (the data), **View** (what the user sees) and **ViewModel** (the logic behind a screen).
+
 <p align="center">
   <a href="docs/architecture-dark.png">
     <picture>
@@ -44,16 +46,35 @@ The app borrows from the cockpit. It opens on the view from the front seats, and
   <sub>Full size: <a href="docs/architecture-light.png">light</a> · <a href="docs/architecture-dark.png">dark</a></sub>
 </p>
 
-MVVM stands for **Model** (the data), **View** (what the user sees) and **ViewModel** (the logic behind a screen).
-
 <details>
 <summary><b>Built with</b></summary>
 
-| Part | Name | Used for | From |
-| --- | --- | --- | --- |
-| Design system | [ParallaxKit](https://github.com/A-bv/ParallaxKit) | pictures that move with the scroll | Custom |
-| App | [UIKit](https://developer.apple.com/documentation/uikit) | the title font | Apple |
-| Web API | [GitHub Gist](https://gist.github.com) | the services and the news | GitHub |
+**Library:** imported code the app calls. **Framework:** imported code that calls the app. **External:** a service outside the app.
+
+<table>
+  <tr><th>From</th><th>Kind</th><th>Part</th><th>Name</th><th>Used for</th></tr>
+  <tr>
+    <th><a href="https://github.com/A-bv"><img src="https://github.com/A-bv.png?size=96" width="48" height="48" alt=""><br>A&#8209;bv</a></th>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="docs/tags/library-dark.svg"><img src="docs/tags/library-light.svg" alt="Library"></picture></td>
+    <td>Design system</td>
+    <td><a href="https://github.com/A-bv/ParallaxKit">ParallaxKit</a></td>
+    <td>Moves the pictures with the scroll.</td>
+  </tr>
+  <tr>
+    <th>Apple</th>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="docs/tags/framework-dark.svg"><img src="docs/tags/framework-light.svg" alt="Framework"></picture></td>
+    <td>App</td>
+    <td><a href="https://developer.apple.com/documentation/uikit">UIKit</a></td>
+    <td>Sets the font of the titles.</td>
+  </tr>
+  <tr>
+    <th>GitHub</th>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="docs/tags/external-dark.svg"><img src="docs/tags/external-light.svg" alt="External"></picture></td>
+    <td>Web API</td>
+    <td><a href="https://gist.github.com">GitHub Gist</a></td>
+    <td>Provides the services and the news.</td>
+  </tr>
+</table>
 
 </details>
 
